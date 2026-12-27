@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:rainbow_log"
+    },
+    {
+      "item": "orespawn:rainbow_log"
+    },
+    {
+      "item": "orespawn:rainbow_log"
+    },
+    {
+      "item": "orespawn:rainbow_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "orespawn:rainbow_wood"
+  }
+}

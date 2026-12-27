@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " d "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:sugar"
+    },
+    "b": {
+      "tag": "minecraft:dyes"
+    },
+    "c": {
+      "item": "minecraft:milk_bucket"
+    },
+    "d": {
+      "item": "orespawn:coconut"
+    }
+  },
+  "result": {
+    "id": "orespawn:tropical_coconut_drink",
+    "count": 1
+  }
+}

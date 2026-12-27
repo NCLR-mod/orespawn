@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 1000.0,
+    "minecraft:movement_speed": 0.3
+  },
+  "width": 0.6,
+  "height": 1.8,
+  "model": "orespawn:blank#main",
+  "texture": "orespawn:entity/blank"
+}

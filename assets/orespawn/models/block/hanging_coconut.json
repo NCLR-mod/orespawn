@@ -1,0 +1,9 @@
+{
+  "parent": "orespawn:custom/coconut_hanging",
+  "textures": {
+    "all": "orespawn:block/coconutblock",
+    "particle": "orespawn:block/coconutblock",
+    "1": "orespawn:block/coconutblock"
+  },
+  "render_type": "solid"
+}

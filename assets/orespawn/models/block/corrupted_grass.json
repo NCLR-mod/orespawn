@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/corrupted_dirt",
+    "up": "orespawn:block/corrupted_grass_top",
+    "north": "orespawn:block/corrupted_grass",
+    "east": "orespawn:block/corrupted_grass",
+    "south": "orespawn:block/corrupted_grass",
+    "west": "orespawn:block/corrupted_grass",
+    "particle": "orespawn:block/corrupted_dirt"
+  },
+  "render_type": "solid"
+}

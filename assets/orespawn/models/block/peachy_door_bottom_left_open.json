@@ -1,0 +1,9 @@
+{
+  "parent": "block/door_bottom_left_open",
+  "textures": {
+    "particle": "orespawn:block/peachdoor_bottom",
+    "bottom": "orespawn:block/peachdoor_bottom",
+    "top": "orespawn:block/peachdoor_top"
+  },
+  "render_type": "cutout"
+}

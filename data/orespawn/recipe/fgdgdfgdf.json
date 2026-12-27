@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:mobzilla_scale"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:mobzillas_helmet"
+  }
+}

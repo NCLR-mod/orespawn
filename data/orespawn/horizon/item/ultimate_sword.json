@@ -1,0 +1,33 @@
+{
+  "template": "minecraft:diamond_sword",
+  "components": {
+    "minecraft:max_damage": 2380,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "id": "orespawn:base_attack_damage",
+        "amount": 39.0,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "id": "orespawn:base_attack_speed",
+        "amount": -2.5,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ],
+    "minecraft:damage_resistant": {
+      "types": "#minecraft:is_fire"
+    },
+    "minecraft:enchantments": {
+      "minecraft:looting": 5,
+      "minecraft:fire_aspect": 3,
+      "minecraft:sharpness": 5,
+      "minecraft:knockback": 3,
+      "minecraft:smite": 5,
+      "minecraft:bane_of_arthropods": 5
+    }
+  }
+}

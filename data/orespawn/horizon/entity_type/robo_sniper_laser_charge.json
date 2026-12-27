@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:snowball",
+  "item": "orespawn:attitude_adjuster",
+  "damage": 0.0
+}

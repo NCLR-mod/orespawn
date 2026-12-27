@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:utopia_fence",
+    "orespawn:crystal_fence",
+    "orespawn:rainbow_fence",
+    "orespawn:compressed_fence",
+    "orespawn:corrupted_fence",
+    "orespawn:palm_tree_fence",
+    "orespawn:dupe_tree_fence",
+    "orespawn:experience_fence",
+    "orespawn:cherry_fences",
+    "orespawn:peachy_fence"
+  ]
+}

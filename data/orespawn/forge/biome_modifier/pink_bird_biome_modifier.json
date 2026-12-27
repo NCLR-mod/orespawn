@@ -1,0 +1,21 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "birch_forest",
+    "dark_forest",
+    "flower_forest",
+    "forest",
+    "orespawn:mining_dimension",
+    "orespawn:utopia_dimension",
+    "orespawn:village_dimension",
+    "plains",
+    "sunflower_plains",
+    "meadow"
+  ],
+  "spawners": {
+    "type": "orespawn:pink_bird",
+    "weight": 45,
+    "minCount": 7,
+    "maxCount": 10
+  }
+}

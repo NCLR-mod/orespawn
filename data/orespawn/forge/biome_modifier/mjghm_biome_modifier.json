@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:tag",
+  "features": "orespawn:mjghm",
+  "step": "underground_ores"
+}

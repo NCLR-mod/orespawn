@@ -1,0 +1,79 @@
+{
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "ambient": [],
+          "axolotls": [],
+          "creature": [],
+          "misc": [],
+          "monster": [
+            {
+              "count": {
+                "max_inclusive": 6,
+                "min_inclusive": 2,
+                "type": "minecraft:uniform"
+              },
+              "type": "zombie",
+              "weight": 70
+            },
+            {
+              "count": {
+                "max_inclusive": 8,
+                "min_inclusive": 1,
+                "type": "minecraft:uniform"
+              },
+              "type": "skeleton",
+              "weight": 80
+            },
+            {
+              "count": {
+                "max_inclusive": 5,
+                "min_inclusive": 1,
+                "type": "minecraft:uniform"
+              },
+              "type": "creeper",
+              "weight": 65
+            }
+          ],
+          "underground_water_creature": [],
+          "water_ambient": [],
+          "water_creature": []
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/fog_color": "#c0d8ff",
+    "minecraft:visual/sky_color": "#79a6ff",
+    "minecraft:visual/water_fog_color": "#050533"
+  },
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "downfall": 0.5,
+  "effects": {
+    "foliage_color": "#55af42",
+    "grass_color": "#70b163",
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [
+      "minecraft:lake_lava_underground"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": true,
+  "temperature": 0.5
+}

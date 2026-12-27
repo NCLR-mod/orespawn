@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:peachy_log",
+    "orespawn:crystal_log",
+    "orespawn:dupe_tree_log",
+    "orespawn:cherry_log",
+    "orespawn:experience_log",
+    "orespawn:corrupted_log",
+    "orespawn:palm_tree_log",
+    "orespawn:compressed_log",
+    "orespawn:rainbow_log",
+    "orespawn:utopia_log"
+  ]
+}

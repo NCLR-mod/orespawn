@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "desert",
+    "beach"
+  ],
+  "spawners": {
+    "type": "orespawn:emperor_scorpion",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

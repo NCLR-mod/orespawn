@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/kkrsjsuijf",
+    "up": "orespawn:block/kkrsjsuijf",
+    "north": "orespawn:block/kkrsjsuijf",
+    "east": "orespawn:block/kkrsjsuijf",
+    "south": "orespawn:block/kkrsjsuijf",
+    "west": "orespawn:block/kkrsjsuijf",
+    "particle": "orespawn:block/kkrsjsuijf"
+  },
+  "render_type": "solid"
+}

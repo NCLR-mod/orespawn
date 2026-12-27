@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 15.0,
+    "minecraft:movement_speed": 0.2
+  },
+  "width": 0.9,
+  "height": 3.0,
+  "model": "orespawn:ent_minion#main",
+  "texture": "orespawn:entity/lol"
+}

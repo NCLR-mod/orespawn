@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:rat_hide"
+    },
+    "b": {
+      "item": "orespawn:rat_tail"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:rat_sword"
+  }
+}

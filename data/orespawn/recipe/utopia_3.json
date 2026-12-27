@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:utopia_log"
+    },
+    {
+      "item": "orespawn:utopia_log"
+    },
+    {
+      "item": "orespawn:utopia_log"
+    },
+    {
+      "item": "orespawn:utopia_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "orespawn:utopia_wood"
+  }
+}

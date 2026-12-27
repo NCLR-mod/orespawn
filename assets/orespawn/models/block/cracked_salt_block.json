@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/salt_chiseled",
+    "up": "orespawn:block/salt_chiseled",
+    "north": "orespawn:block/salt_chiseled",
+    "east": "orespawn:block/salt_chiseled",
+    "south": "orespawn:block/salt_chiseled",
+    "west": "orespawn:block/salt_chiseled",
+    "particle": "orespawn:block/salt_chiseled"
+  },
+  "render_type": "solid"
+}

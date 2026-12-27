@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/mothy",
+    "up": "orespawn:block/mothy",
+    "north": "orespawn:block/mothy",
+    "east": "orespawn:block/mothy",
+    "south": "orespawn:block/mothy",
+    "west": "orespawn:block/mothy",
+    "particle": "orespawn:block/mothy"
+  },
+  "render_type": "solid"
+}

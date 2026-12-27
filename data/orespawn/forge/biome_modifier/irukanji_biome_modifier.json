@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "orespawn:crystal_plains",
+  "spawners": {
+    "type": "orespawn:irukanji",
+    "weight": 15,
+    "minCount": 1,
+    "maxCount": 5
+  }
+}

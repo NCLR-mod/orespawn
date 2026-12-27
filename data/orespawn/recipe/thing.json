@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "de "
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:leuce"
+    },
+    "b": {
+      "item": "orespawn:tomato"
+    },
+    "c": {
+      "item": "minecraft:beetroot"
+    },
+    "d": {
+      "item": "minecraft:carrot"
+    },
+    "e": {
+      "item": "minecraft:bowl"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:salad"
+  }
+}

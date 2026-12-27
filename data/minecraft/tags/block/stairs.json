@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:utopia_stairs",
+    "orespawn:crystal_stairs",
+    "orespawn:marble_stairs",
+    "orespawn:rainbow_stairs",
+    "orespawn:compressed_stairs",
+    "orespawn:corrupted_stairs",
+    "orespawn:palm_tree_stairs",
+    "orespawn:dupe_tree_staiurs",
+    "orespawn:experience_stairs",
+    "orespawn:cherry_stairs",
+    "orespawn:peachy_stairs"
+  ]
+}

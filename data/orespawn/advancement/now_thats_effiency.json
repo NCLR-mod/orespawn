@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "orespawn:miners_dream"
+    },
+    "title": {
+      "translate": "advancements.now_thats_effiency.title"
+    },
+    "description": {
+      "translate": "advancements.now_thats_effiency.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "now_thats_effiency_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "orespawn:miners_dream"
+            ],
+            "count": {
+              "min": 1,
+              "max": 64
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "orespawn:tab"
+}

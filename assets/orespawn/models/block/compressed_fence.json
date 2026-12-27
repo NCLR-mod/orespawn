@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_side",
+  "textures": {
+    "texture": "orespawn:block/compressedplanks",
+    "particle": "orespawn:block/compressedplanks"
+  },
+  "render_type": "solid"
+}

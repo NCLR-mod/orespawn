@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:rhyno_beetle_scale"
+    },
+    "b": {
+      "item": "orespawn:laser_charge"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:rhyno_boots"
+  }
+}

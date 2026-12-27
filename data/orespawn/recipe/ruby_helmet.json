@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:ruby"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:ruby_armor_helmet"
+  }
+}

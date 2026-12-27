@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:crystal_energy"
+    },
+    {
+      "item": "orespawn:crystal_shards"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:torch"
+  }
+}

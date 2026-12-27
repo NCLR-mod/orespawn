@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 1508058223,
+    "separation": 12,
+    "spacing": 32,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:the_nightmare_spire",
+      "weight": 1
+    }
+  ]
+}

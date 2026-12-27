@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 602068430,
+    "separation": 10,
+    "spacing": 13,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:crystal_cows",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 179711936,
+    "separation": 12,
+    "spacing": 15,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:peacocks",
+      "weight": 1
+    }
+  ]
+}

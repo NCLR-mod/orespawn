@@ -1,0 +1,41 @@
+{
+  "template": "minecraft:diamond_boots",
+  "components": {
+    "minecraft:enchantments": {
+      "minecraft:protection": 7,
+      "minecraft:fire_protection": 7,
+      "minecraft:blast_protection": 7,
+      "minecraft:projectile_protection": 7
+    },
+    "minecraft:max_damage": 1105,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "orespawn:base_armor",
+        "amount": 7,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "orespawn:base_armor_toughness",
+        "amount": 4.2,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:knockback_resistance",
+        "id": "orespawn:base_knockback_resistance",
+        "amount": 0.2,
+        "operation": "add_value",
+        "slot": "feet"
+      }
+    ],
+    "minecraft:equippable": {
+      "slot": "feet",
+      "asset_id": "orespawn:rhyno",
+      "equip_sound": "item.armor.equip_netherite",
+      "damage_on_hurt": true
+    }
+  }
+}

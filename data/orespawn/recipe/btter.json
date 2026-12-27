@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:milk_bucket"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:butter"
+  }
+}

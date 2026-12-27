@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/corrupted_bricks",
+    "up": "orespawn:block/corrupted_bricks",
+    "north": "orespawn:block/corrupted_bricks",
+    "east": "orespawn:block/corrupted_bricks",
+    "south": "orespawn:block/corrupted_bricks",
+    "west": "orespawn:block/corrupted_bricks",
+    "particle": "orespawn:block/corrupted_bricks"
+  },
+  "render_type": "solid"
+}

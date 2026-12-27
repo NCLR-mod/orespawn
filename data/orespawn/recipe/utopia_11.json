@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:utopia_planks"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:utopia_pressure_plate"
+  }
+}

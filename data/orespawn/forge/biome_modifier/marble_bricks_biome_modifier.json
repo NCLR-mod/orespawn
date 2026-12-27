@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "orespawn:mining_dimension",
+  "features": "orespawn:marble_bricks",
+  "step": "underground_ores"
+}

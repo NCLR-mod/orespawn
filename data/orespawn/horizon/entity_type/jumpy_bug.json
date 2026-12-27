@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 200.0,
+    "minecraft:movement_speed": 0.4
+  },
+  "width": 4.5,
+  "height": 4.2,
+  "model": "orespawn:jumpybug#main",
+  "texture": "orespawn:entity/jumpy_bug"
+}

@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:snowball",
+  "item": "orespawn:laser_charge",
+  "damage": 0.0
+}

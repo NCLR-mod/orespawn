@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:moth_scale"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:mothra_scale_boots"
+  }
+}

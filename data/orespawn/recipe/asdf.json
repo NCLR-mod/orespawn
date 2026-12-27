@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:mjghm"
+    },
+    {
+      "item": "orespawn:mjghm"
+    },
+    {
+      "item": "orespawn:mjghm"
+    },
+    {
+      "item": "orespawn:mjghm"
+    },
+    {
+      "item": "orespawn:mjghm"
+    },
+    {
+      "item": "orespawn:mjghm"
+    },
+    {
+      "item": "orespawn:mjghm"
+    },
+    {
+      "item": "orespawn:mjghm"
+    },
+    {
+      "item": "orespawn:mjghm"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "orespawn:edrthfgh"
+  }
+}

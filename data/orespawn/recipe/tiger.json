@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.91,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "orespawn:tigers_eye"
+  },
+  "result": {
+    "id": "orespawn:tigers_eye_ingot"
+  }
+}

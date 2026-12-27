@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 200.0,
+    "minecraft:movement_speed": 0.3
+  },
+  "width": 2.2,
+  "height": 4.0,
+  "fire_immune": true,
+  "model": "orespawn:robopounder#main",
+  "texture": "orespawn:entity/pounder"
+}

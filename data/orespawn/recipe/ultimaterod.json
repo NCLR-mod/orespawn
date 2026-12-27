@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " bc",
+    "b c"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:ultimate_ingot"
+    },
+    "b": {
+      "item": "orespawn:netherite_stick"
+    },
+    "c": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:ultimate_fishing_rod"
+  }
+}

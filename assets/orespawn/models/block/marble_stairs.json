@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "orespawn:block/marble",
+    "bottom": "orespawn:block/marble",
+    "top": "orespawn:block/marble",
+    "side": "orespawn:block/marble"
+  },
+  "render_type": "solid"
+}

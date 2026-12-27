@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "orespawn:block/explog",
+    "particle": "orespawn:block/explog"
+  },
+  "render_type": "solid"
+}

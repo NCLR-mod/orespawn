@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "orespawn:compressed_stone"
+  },
+  "result": {
+    "id": "orespawn:compressed_tiles"
+  }
+}

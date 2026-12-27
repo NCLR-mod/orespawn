@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/crystaldirt",
+    "up": "orespawn:block/crystaldirt",
+    "north": "orespawn:block/crystaldirt",
+    "east": "orespawn:block/crystaldirt",
+    "south": "orespawn:block/crystaldirt",
+    "west": "orespawn:block/crystaldirt",
+    "particle": "orespawn:block/crystaldirt"
+  },
+  "render_type": "translucent"
+}

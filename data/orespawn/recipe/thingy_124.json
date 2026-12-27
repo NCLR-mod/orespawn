@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a ",
+    "bc",
+    "b "
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:bighamy"
+    },
+    "b": {
+      "item": "orespawn:ultimate_sword"
+    },
+    "c": {
+      "item": "orespawn:green_goo"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:attitude_adjuster"
+  }
+}

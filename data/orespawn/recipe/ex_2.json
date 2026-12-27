@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "orespawn:experience_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "orespawn:experience_plansk"
+  }
+}

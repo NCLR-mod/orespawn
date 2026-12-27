@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 1.0,
+    "minecraft:movement_speed": 0.0
+  },
+  "width": 0.6,
+  "height": 0.6,
+  "model": "orespawn:nastybomb#main",
+  "texture": "orespawn:entity/nasty"
+}

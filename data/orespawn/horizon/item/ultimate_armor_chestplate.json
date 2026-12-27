@@ -1,0 +1,41 @@
+{
+  "template": "minecraft:diamond_chestplate",
+  "components": {
+    "minecraft:max_damage": 1200,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "orespawn:base_armor",
+        "amount": 12,
+        "operation": "add_value",
+        "slot": "chest"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "orespawn:base_armor_toughness",
+        "amount": 4.0,
+        "operation": "add_value",
+        "slot": "chest"
+      },
+      {
+        "type": "minecraft:knockback_resistance",
+        "id": "orespawn:base_knockback_resistance",
+        "amount": 0.1,
+        "operation": "add_value",
+        "slot": "chest"
+      }
+    ],
+    "minecraft:equippable": {
+      "slot": "chest",
+      "asset_id": "orespawn:ultimate_armor",
+      "equip_sound": "item.armor.equip_diamond",
+      "damage_on_hurt": true
+    },
+    "minecraft:enchantments": {
+      "minecraft:protection": 5,
+      "minecraft:fire_protection": 5,
+      "minecraft:blast_protection": 5,
+      "minecraft:projectile_protection": 5
+    }
+  }
+}

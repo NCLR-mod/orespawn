@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/molenoid_soil",
+    "up": "orespawn:block/molenoid_soil",
+    "north": "orespawn:block/molenoid_soil",
+    "east": "orespawn:block/molenoid_soil",
+    "south": "orespawn:block/molenoid_soil",
+    "west": "orespawn:block/molenoid_soil",
+    "particle": "orespawn:block/molenoid_soil"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:crystal_grass",
+    "orespawn:corrupted_dirt",
+    "orespawn:corrupted_grass",
+    "orespawn:compressed_dirt",
+    "orespawn:compressed_grass",
+    "orespawn:rainbow_grass",
+    "orespawn:rainbow_dirt",
+    "orespawn:utopia_grass",
+    "orespawn:utopia_dirt"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "orespawn:blocks/lava_foam",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "orespawn:lava_foam"
+        }
+      ]
+    }
+  ]
+}

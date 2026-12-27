@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_post",
+  "textures": {
+    "texture": "orespawn:block/afgag",
+    "particle": "orespawn:block/afgag"
+  },
+  "render_type": "solid"
+}

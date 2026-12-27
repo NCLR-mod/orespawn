@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/palm_log_top",
+    "up": "orespawn:block/palm_log_top",
+    "north": "orespawn:block/palm_log",
+    "east": "orespawn:block/palm_log",
+    "south": "orespawn:block/palm_log",
+    "west": "orespawn:block/palm_log",
+    "particle": "orespawn:block/palm_log_top"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "block/door_bottom_right_open",
+  "textures": {
+    "particle": "orespawn:block/palm_tree_door_bottom",
+    "bottom": "orespawn:block/palm_tree_door_bottom",
+    "top": "orespawn:block/palm_tree_door_top"
+  },
+  "render_type": "cutout"
+}

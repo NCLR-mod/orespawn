@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "orespawn:crystal_plains",
+  "features": "orespawn:crystal_dandelion",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/corruptedmud",
+    "up": "orespawn:block/corruptedmud",
+    "north": "orespawn:block/corruptedmud",
+    "east": "orespawn:block/corruptedmud",
+    "south": "orespawn:block/corruptedmud",
+    "west": "orespawn:block/corruptedmud",
+    "particle": "orespawn:block/corruptedmud"
+  },
+  "render_type": "solid"
+}

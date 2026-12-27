@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:titanium_nugget"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:titanium_block"
+  }
+}

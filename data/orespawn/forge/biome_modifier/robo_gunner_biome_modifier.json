@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "orespawn:village_dimension",
+  "spawners": {
+    "type": "orespawn:robo_gunner",
+    "weight": 15,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

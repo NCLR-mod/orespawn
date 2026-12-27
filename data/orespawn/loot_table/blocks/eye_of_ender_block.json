@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "orespawn:blocks/eye_of_ender_block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "orespawn:eye_of_ender_block"
+        }
+      ]
+    }
+  ]
+}

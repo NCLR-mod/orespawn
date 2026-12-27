@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "orespawn:mining_dimension",
+  "features": "orespawn:big_mining_light_flower",
+  "step": "vegetal_decoration"
+}

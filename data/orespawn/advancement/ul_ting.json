@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "orespawn:ultimate_ingot"
+    },
+    "title": {
+      "translate": "advancements.ul_ting.title"
+    },
+    "description": {
+      "translate": "advancements.ul_ting.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "ul_ting_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "orespawn:ultimate_ingot"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "orespawn:tab"
+}

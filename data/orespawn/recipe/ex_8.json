@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_pressure_plate",
+  "category": "redstone",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:experience_plansk"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:experience_pressure_plate"
+  }
+}

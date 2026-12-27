@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "plains",
+    "dripstone_caves",
+    "lush_caves"
+  ],
+  "spawners": {
+    "type": "orespawn:wtf",
+    "weight": 35,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

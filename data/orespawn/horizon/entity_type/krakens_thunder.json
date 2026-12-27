@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:snowball",
+  "item": "orespawn:scorpion_stinger",
+  "damage": 0.0
+}

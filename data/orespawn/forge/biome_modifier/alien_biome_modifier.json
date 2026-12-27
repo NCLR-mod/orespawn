@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "orespawn:danger_dimension",
+    "orespawn:mining_dimension"
+  ],
+  "spawners": {
+    "type": "orespawn:alien",
+    "weight": 15,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

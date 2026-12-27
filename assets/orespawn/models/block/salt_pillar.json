@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/image_2024-10-27_000910149",
+    "up": "orespawn:block/image_2024-10-27_000910149",
+    "north": "orespawn:block/salt_piller",
+    "east": "orespawn:block/salt_piller",
+    "south": "orespawn:block/salt_piller",
+    "west": "orespawn:block/salt_piller",
+    "particle": "orespawn:block/image_2024-10-27_000910149"
+  },
+  "render_type": "solid"
+}

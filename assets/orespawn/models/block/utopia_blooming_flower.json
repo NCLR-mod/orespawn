@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "orespawn:block/utopiabloomingflower",
+    "particle": "orespawn:block/utopiabloomingflower"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "spawners": {
+    "type": "orespawn:easter_bunny",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 4
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_orientable_trapdoor_open",
+  "textures": {
+    "texture": "orespawn:block/aaaa",
+    "particle": "orespawn:block/aaaa"
+  },
+  "render_type": "cutout"
+}

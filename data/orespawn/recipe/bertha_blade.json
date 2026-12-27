@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ab",
+    "cde",
+    "fg "
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:worm_tooth"
+    },
+    "b": {
+      "item": "orespawn:kraken_tooth"
+    },
+    "c": {
+      "item": "orespawn:vortex_eye"
+    },
+    "d": {
+      "item": "orespawn:ultimate_sword"
+    },
+    "e": {
+      "item": "orespawn:trex_tooth"
+    },
+    "f": {
+      "item": "orespawn:cater_killer_jaw"
+    },
+    "g": {
+      "item": "orespawn:sea_viper_tongue"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:big_bertha_blade"
+  }
+}

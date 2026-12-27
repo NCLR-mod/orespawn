@@ -1,0 +1,41 @@
+{
+  "template": "minecraft:diamond_boots",
+  "components": {
+    "minecraft:max_damage": 975,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "orespawn:base_armor",
+        "amount": 6,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "orespawn:base_armor_toughness",
+        "amount": 4.0,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:knockback_resistance",
+        "id": "orespawn:base_knockback_resistance",
+        "amount": 0.1,
+        "operation": "add_value",
+        "slot": "feet"
+      }
+    ],
+    "minecraft:equippable": {
+      "slot": "feet",
+      "asset_id": "orespawn:ultimate_armor",
+      "equip_sound": "item.armor.equip_diamond",
+      "damage_on_hurt": true
+    },
+    "minecraft:enchantments": {
+      "minecraft:protection": 5,
+      "minecraft:fire_protection": 5,
+      "minecraft:blast_protection": 5,
+      "minecraft:projectile_protection": 5
+    }
+  }
+}

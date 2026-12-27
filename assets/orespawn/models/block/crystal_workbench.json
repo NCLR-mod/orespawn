@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/crystalworkbenchbottom",
+    "up": "orespawn:block/crystalworkbenchtop",
+    "north": "orespawn:block/crystalworkbenchside",
+    "east": "orespawn:block/crystalworkbenchfront",
+    "south": "orespawn:block/crystalworkbenchside",
+    "west": "orespawn:block/crystalworkbenchfront",
+    "particle": "orespawn:block/crystalworkbenchbottom"
+  },
+  "render_type": "solid"
+}

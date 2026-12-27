@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "orespawn:block/strippedrainbowlog",
+    "particle": "orespawn:block/strippedrainbowlog"
+  },
+  "render_type": "solid"
+}

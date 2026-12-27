@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "orespawn:salt_block"
+  },
+  "result": {
+    "id": "orespawn:cracked_salt_block"
+  }
+}

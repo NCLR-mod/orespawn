@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:butter"
+    },
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "orespawn:tomato"
+    },
+    {
+      "item": "orespawn:cooked_bacon"
+    },
+    {
+      "item": "orespawn:leuce"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "orespawn:blt"
+  }
+}

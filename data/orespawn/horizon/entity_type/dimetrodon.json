@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 30.0,
+    "minecraft:movement_speed": 0.3
+  },
+  "width": 1.3,
+  "height": 1.2,
+  "model": "orespawn:demetridon#main",
+  "texture": "orespawn:entity/testytt"
+}

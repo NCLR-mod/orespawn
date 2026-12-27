@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:crystal_planks"
+    },
+    {
+      "item": "orespawn:crystal_planks"
+    }
+  ],
+  "result": {
+    "count": 6,
+    "id": "orespawn:crystal_shards"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:utopia_stone",
+    "orespawn:utopia_dirt",
+    "orespawn:utopia_grass",
+    "orespawn:marble",
+    "orespawn:rainbow_dirt",
+    "orespawn:rainbow_grass",
+    "orespawn:corrupted_stone",
+    "orespawn:corrupted_dirt",
+    "orespawn:corrupted_grass",
+    "orespawn:kyanite",
+    "orespawn:crystal_dirt",
+    "orespawn:crystal_grass",
+    "minecraft:dirt",
+    "minecraft:grass_block",
+    "orespawn:compressed_grass",
+    "minecraft:stone",
+    "orespawn:compressed_dirt"
+  ]
+}

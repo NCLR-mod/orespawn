@@ -1,0 +1,14 @@
+{
+  "scorpionclaw": {
+    "subtitle": "subtitles.orespawn.scorpionclaw",
+    "sounds": [
+      { "name": "orespawn:scorpionclaw", "stream": false }
+    ]
+  },
+  "party": {
+    "subtitle": "subtitles.orespawn.party",
+    "sounds": [
+      { "name": "orespawn:party", "stream": false }
+    ]
+  }
+}

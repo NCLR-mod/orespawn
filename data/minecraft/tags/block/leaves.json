@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:utopia_leaves",
+    "orespawn:rainbow_leaves",
+    "orespawn:compressed_leaves",
+    "orespawn:corrupted_leaves",
+    "orespawn:palm_tree_leaves",
+    "orespawn:experience_leaves",
+    "orespawn:cherry_leaves",
+    "orespawn:peachy_leaves",
+    "orespawn:crystal_leaves",
+    "orespawn:dupe_tree_leaves",
+    "orespawn:red_crystal_leaves"
+  ]
+}

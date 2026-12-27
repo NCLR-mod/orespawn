@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/lavafoam",
+    "up": "orespawn:block/lavafoam",
+    "north": "orespawn:block/lavafoam",
+    "east": "orespawn:block/lavafoam",
+    "south": "orespawn:block/lavafoam",
+    "west": "orespawn:block/lavafoam",
+    "particle": "orespawn:block/lavafoam"
+  },
+  "render_type": "solid"
+}

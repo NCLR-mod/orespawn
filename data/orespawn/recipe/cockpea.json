@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 2.1,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "orespawn:raw_peacock"
+  },
+  "result": {
+    "id": "orespawn:cooked_peacock"
+  }
+}

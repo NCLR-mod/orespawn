@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:tigers_eye_shovel",
+    "orespawn:rubys_shovel",
+    "orespawn:pink_tourmaline_shovel",
+    "orespawn:kyanite_shovel",
+    "orespawn:crystal_wood_shovel",
+    "orespawn:amethyst_shovel",
+    "orespawn:emeralds_shovel",
+    "orespawn:ultimate_shovel"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 722738870,
+    "separation": 850,
+    "spacing": 1000,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:the_goodness_tree",
+      "weight": 1
+    }
+  ]
+}

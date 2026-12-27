@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/pinktourmalineore",
+    "up": "orespawn:block/pinktourmalineore",
+    "north": "orespawn:block/pinktourmalineore",
+    "east": "orespawn:block/pinktourmalineore",
+    "south": "orespawn:block/pinktourmalineore",
+    "west": "orespawn:block/pinktourmalineore",
+    "particle": "orespawn:block/pinktourmalineore"
+  },
+  "render_type": "translucent"
+}

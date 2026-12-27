@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "orespawn:block/plank",
+    "bottom": "orespawn:block/plank",
+    "top": "orespawn:block/plank",
+    "side": "orespawn:block/plank"
+  },
+  "render_type": "solid"
+}

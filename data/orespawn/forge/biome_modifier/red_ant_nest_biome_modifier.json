@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:tag",
+  "features": "orespawn:red_ant_nest",
+  "step": "underground_ores"
+}

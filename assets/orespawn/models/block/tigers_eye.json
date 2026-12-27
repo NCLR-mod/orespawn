@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/tigerseyeorenew",
+    "up": "orespawn:block/tigerseyeorenew",
+    "north": "orespawn:block/tigerseyeorenew",
+    "east": "orespawn:block/tigerseyeorenew",
+    "south": "orespawn:block/tigerseyeorenew",
+    "west": "orespawn:block/tigerseyeorenew",
+    "particle": "orespawn:block/tigerseyeorenew"
+  },
+  "render_type": "translucent"
+}

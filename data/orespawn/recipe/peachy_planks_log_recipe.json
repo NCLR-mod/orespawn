@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "orespawn:peachy_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "orespawn:peachy_planks"
+  }
+}

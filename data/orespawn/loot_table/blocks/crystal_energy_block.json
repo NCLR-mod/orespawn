@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "orespawn:blocks/crystal_energy_block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "orespawn:crystal_energy",
+          "modifier": [
+            {
+              "count": 4,
+              "type": "minecraft:set_count"
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

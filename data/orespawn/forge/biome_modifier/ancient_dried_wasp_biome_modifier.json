@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:tag",
+  "features": "orespawn:ancient_dried_wasp",
+  "step": "underground_ores"
+}

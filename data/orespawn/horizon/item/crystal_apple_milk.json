@@ -1,0 +1,20 @@
+{
+  "template": "minecraft:apple",
+  "components": {
+    "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 1.0,
+      "can_always_eat": true
+    },
+    "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink",
+      "sound": "minecraft:entity.generic.drink",
+      "has_consume_particles": true
+    },
+    "minecraft:use_remainder": {
+      "id": "minecraft:bucket",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:allay",
+  "attributes": {
+    "minecraft:max_health": 150.0,
+    "minecraft:movement_speed": 0.4
+  },
+  "width": 0.4,
+  "height": 0.5,
+  "model": "orespawn:vortex#main",
+  "texture": "orespawn:entity/vortex"
+}

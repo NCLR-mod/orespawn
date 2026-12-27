@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    "cd"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:leuce"
+    },
+    "b": {
+      "item": "minecraft:bread"
+    },
+    "c": {
+      "item": "orespawn:tomato"
+    },
+    "d": {
+      "item": "orespawn:cooked_crab_meat"
+    }
+  },
+  "result": {
+    "count": 2,
+    "id": "orespawn:crabby_patty"
+  }
+}

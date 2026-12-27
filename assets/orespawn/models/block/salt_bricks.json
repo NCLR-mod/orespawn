@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/salt_brick",
+    "up": "orespawn:block/salt_brick",
+    "north": "orespawn:block/salt_brick",
+    "east": "orespawn:block/salt_brick",
+    "south": "orespawn:block/salt_brick",
+    "west": "orespawn:block/salt_brick",
+    "particle": "orespawn:block/salt_brick"
+  },
+  "render_type": "solid"
+}

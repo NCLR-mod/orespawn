@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/compressedstonebricks",
+    "up": "orespawn:block/compressedstonebricks",
+    "north": "orespawn:block/compressedstonebricks",
+    "east": "orespawn:block/compressedstonebricks",
+    "south": "orespawn:block/compressedstonebricks",
+    "west": "orespawn:block/compressedstonebricks",
+    "particle": "orespawn:block/compressedstonebricks"
+  },
+  "render_type": "solid"
+}

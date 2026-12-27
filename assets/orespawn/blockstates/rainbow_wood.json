@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "orespawn:block/rainbow_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "orespawn:block/rainbow_wood"
+    },
+    "axis=z": {
+      "model": "orespawn:block/rainbow_wood",
+      "x": 90
+    }
+  }
+}

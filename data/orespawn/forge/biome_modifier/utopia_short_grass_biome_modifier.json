@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "orespawn:utopia_dimension",
+  "features": "orespawn:utopia_short_grass",
+  "step": "vegetal_decoration"
+}

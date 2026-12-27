@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "orespawn:danger_dimension",
+  "features": "orespawn:corrupted_vegetation_4",
+  "step": "vegetal_decoration"
+}

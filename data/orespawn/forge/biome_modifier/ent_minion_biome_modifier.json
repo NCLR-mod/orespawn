@@ -1,0 +1,17 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "forest",
+    "plains",
+    "orespawn:peachy_forest",
+    "birch_forest",
+    "dark_forest",
+    "flower_forest"
+  ],
+  "spawners": {
+    "type": "orespawn:ent_minion",
+    "weight": 70,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}

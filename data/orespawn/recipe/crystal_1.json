@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:crystal_wood"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "orespawn:crystal_planks"
+  }
+}

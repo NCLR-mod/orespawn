@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "orespawn:block/compressedshortgrass",
+    "particle": "orespawn:block/compressedshortgrass"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/rexy",
+    "up": "orespawn:block/rexy",
+    "north": "orespawn:block/rexy",
+    "east": "orespawn:block/rexy",
+    "south": "orespawn:block/rexy",
+    "west": "orespawn:block/rexy",
+    "particle": "orespawn:block/rexy"
+  },
+  "render_type": "solid"
+}

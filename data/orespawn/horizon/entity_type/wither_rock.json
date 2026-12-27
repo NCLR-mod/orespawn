@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 1.0,
+    "minecraft:movement_speed": 0.0
+  },
+  "width": 0.8,
+  "height": 0.8,
+  "model": "orespawn:rock_living#main",
+  "texture": "orespawn:entity/weakness"
+}

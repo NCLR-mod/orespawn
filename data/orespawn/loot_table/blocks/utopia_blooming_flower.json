@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "orespawn:blocks/utopia_blooming_flower",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "orespawn:utopia_blooming_flower"
+        }
+      ]
+    }
+  ]
+}

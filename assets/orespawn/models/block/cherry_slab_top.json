@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "particle": "orespawn:block/afgag",
+    "bottom": "orespawn:block/afgag",
+    "top": "orespawn:block/afgag",
+    "side": "orespawn:block/afgag"
+  },
+  "render_type": "solid"
+}

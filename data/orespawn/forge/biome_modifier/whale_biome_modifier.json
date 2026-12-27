@@ -1,0 +1,15 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "lukewarm_ocean",
+    "ocean",
+    "warm_ocean",
+    "orespawn:crystal_plains"
+  ],
+  "spawners": {
+    "type": "orespawn:whale",
+    "weight": 2,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

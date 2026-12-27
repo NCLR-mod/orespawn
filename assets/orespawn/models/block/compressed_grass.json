@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/compresseddirt",
+    "up": "orespawn:block/compressedgrasstop",
+    "north": "orespawn:block/compressedgrass",
+    "east": "orespawn:block/compressedgrass",
+    "south": "orespawn:block/compressedgrass",
+    "west": "orespawn:block/compressedgrass",
+    "particle": "orespawn:block/compresseddirt"
+  },
+  "render_type": "solid"
+}

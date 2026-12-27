@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_pressure_plate",
+  "category": "redstone",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:cherry_planks"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:cherry_pressure_plate"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "template": "minecraft:iron_ingot",
+  "rarity": "epic",
+  "components": {
+    "minecraft:damage_resistant": {
+      "types": "#minecraft:is_fire"
+    },
+    "minecraft:max_damage": 724
+  }
+}

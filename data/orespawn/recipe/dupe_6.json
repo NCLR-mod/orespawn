@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:dupe_tree_planks"
+    }
+  },
+  "result": {
+    "count": 6,
+    "id": "orespawn:dupe_tree_slab"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "birch_forest",
+    "crimson_forest",
+    "flower_forest",
+    "forest",
+    "old_growth_birch_forest",
+    "warped_forest",
+    "windswept_forest",
+    "plains",
+    "sunflower_plains"
+  ],
+  "spawners": {
+    "type": "orespawn:platypus",
+    "weight": 40,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

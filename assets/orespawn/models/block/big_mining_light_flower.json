@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "orespawn:block/bigminersflower",
+    "particle": "orespawn:block/bigminersflower"
+  },
+  "render_type": "cutout"
+}

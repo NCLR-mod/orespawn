@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:ruby_block",
+    "orespawn:ruby_ore",
+    "orespawn:amethyst_block",
+    "orespawn:amethyst_ore",
+    "orespawn:titanium_block",
+    "orespawn:titanium_ore",
+    "orespawn:uranium_block",
+    "orespawn:uranium_ore"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "orespawn:block/salt_pillar",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "orespawn:block/salt_pillar"
+    },
+    "axis=z": {
+      "model": "orespawn:block/salt_pillar",
+      "x": 90
+    }
+  }
+}

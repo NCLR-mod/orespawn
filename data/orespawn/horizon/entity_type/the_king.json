@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 1024.0,
+    "minecraft:movement_speed": 0.4
+  },
+  "width": 2.5,
+  "height": 2.5,
+  "fire_immune": true,
+  "model": "orespawn:king#main",
+  "texture": "orespawn:entity/the_king"
+}

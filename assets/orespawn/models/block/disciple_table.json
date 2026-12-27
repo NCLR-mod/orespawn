@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/pasted_4",
+    "up": "orespawn:block/pasted_4",
+    "north": "orespawn:block/pasted_5",
+    "east": "orespawn:block/pasted_6",
+    "south": "orespawn:block/pasted_5",
+    "west": "orespawn:block/pasted_6",
+    "particle": "orespawn:block/pasted_4"
+  },
+  "render_type": "solid"
+}

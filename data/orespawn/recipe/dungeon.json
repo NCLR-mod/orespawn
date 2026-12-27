@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcd",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:redstone_block"
+    },
+    "b": {
+      "item": "orespawn:instantaneous_shelter"
+    },
+    "c": {
+      "item": "orespawn:craziness_cube"
+    },
+    "d": {
+      "item": "orespawn:instantaneous_garden"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:random_structure_spawner"
+  }
+}

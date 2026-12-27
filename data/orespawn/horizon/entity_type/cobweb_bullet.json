@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:snowball",
+  "item": "orespawn:normal_rock",
+  "damage": 0.0
+}

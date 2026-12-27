@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "orespawn:village_dimension",
+  "features": "orespawn:big_rainbow_mushroom",
+  "step": "vegetal_decoration"
+}

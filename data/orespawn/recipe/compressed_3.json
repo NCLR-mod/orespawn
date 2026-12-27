@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:compressed_log"
+    },
+    {
+      "item": "orespawn:compressed_log"
+    },
+    {
+      "item": "orespawn:compressed_log"
+    },
+    {
+      "item": "orespawn:compressed_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "orespawn:compressed_wood"
+  }
+}

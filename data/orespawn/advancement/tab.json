@@ -1,0 +1,36 @@
+{
+  "display": {
+    "background": "minecraft:textures/block/stone.png",
+    "icon": {
+      "id": "orespawn:titanium_block"
+    },
+    "title": {
+      "translate": "advancements.tab.title"
+    },
+    "description": {
+      "translate": "advancements.tab.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "tab_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:crafting_table"
+            ],
+            "count": {
+              "min": 0,
+              "max": 0
+            }
+          }
+        ]
+      }
+    }
+  }
+}

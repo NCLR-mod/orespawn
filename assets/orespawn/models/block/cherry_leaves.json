@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "orespawn:block/chereryleaf",
+    "particle": "orespawn:block/chereryleaf"
+  }
+}

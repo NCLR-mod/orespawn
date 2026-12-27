@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:pink_tourmaline_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "orespawn:pink_tourmaline_ingot"
+  }
+}

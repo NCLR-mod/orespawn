@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:amethyst"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:amethyst_block"
+  }
+}

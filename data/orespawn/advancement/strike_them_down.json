@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "orespawn:thunder_staff"
+    },
+    "title": {
+      "translate": "advancements.strike_them_down.title"
+    },
+    "description": {
+      "translate": "advancements.strike_them_down.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "strike_them_down_0": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "orespawn:thunder_staff"
+            ],
+            "count": {
+              "min": 1,
+              "max": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "orespawn:tab"
+}

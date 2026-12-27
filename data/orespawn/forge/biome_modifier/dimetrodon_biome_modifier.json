@@ -1,0 +1,16 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "beach",
+    "jungle",
+    "orespawn:mining_dimension",
+    "mangrove_swamp",
+    "swamp"
+  ],
+  "spawners": {
+    "type": "orespawn:dimetrodon",
+    "weight": 35,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

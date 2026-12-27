@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "orespawn:crystal_plains",
+  "spawners": {
+    "type": "orespawn:rat",
+    "weight": 45,
+    "minCount": 3,
+    "maxCount": 7
+  }
+}

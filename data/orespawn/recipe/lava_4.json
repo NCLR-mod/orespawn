@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:lava_eel"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:lavaa_eel_boots"
+  }
+}

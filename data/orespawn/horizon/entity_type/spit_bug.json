@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 100.0,
+    "minecraft:movement_speed": 0.2
+  },
+  "width": 1.8,
+  "height": 1.8,
+  "model": "orespawn:spitbug#main",
+  "texture": "orespawn:entity/spitbug2"
+}

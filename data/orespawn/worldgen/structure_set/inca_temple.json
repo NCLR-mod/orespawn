@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 1231944438,
+    "separation": 9,
+    "spacing": 24,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:inca_temple",
+      "weight": 1
+    }
+  ]
+}

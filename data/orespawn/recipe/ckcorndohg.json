@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    "cd"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:corn"
+    },
+    "b": {
+      "item": "minecraft:stick"
+    },
+    "c": {
+      "item": "minecraft:porkchop"
+    },
+    "d": {
+      "item": "minecraft:chicken"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:corndog"
+  }
+}

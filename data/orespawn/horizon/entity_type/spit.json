@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:snowball",
+  "item": "orespawn:spit_bug_spawn_egg",
+  "damage": 0.0
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/pressure_plate_up",
+  "textures": {
+    "particle": "orespawn:block/palm_planks",
+    "texture": "orespawn:block/palm_planks"
+  },
+  "render_type": "solid"
+}

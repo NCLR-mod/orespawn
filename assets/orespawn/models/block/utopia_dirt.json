@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/utopiadirt",
+    "up": "orespawn:block/utopiadirt",
+    "north": "orespawn:block/utopiadirt",
+    "east": "orespawn:block/utopiadirt",
+    "south": "orespawn:block/utopiadirt",
+    "west": "orespawn:block/utopiadirt",
+    "particle": "orespawn:block/utopiadirt"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:amethyst"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:amethyst_armor_helmet"
+  }
+}

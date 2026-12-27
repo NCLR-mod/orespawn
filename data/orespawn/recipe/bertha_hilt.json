@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab ",
+    "cde",
+    " fg"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:sea_monster_scale"
+    },
+    "b": {
+      "item": "orespawn:nightmare_scale"
+    },
+    "c": {
+      "item": "orespawn:jumpy_bug_scale"
+    },
+    "d": {
+      "item": "orespawn:molenoid_nose"
+    },
+    "e": {
+      "item": "orespawn:emperor_scorpion_scale"
+    },
+    "f": {
+      "item": "orespawn:moth_scale"
+    },
+    "g": {
+      "item": "orespawn:basilisc_scale"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:big_bertha_hilt"
+  }
+}

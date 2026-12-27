@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/manty",
+    "up": "orespawn:block/manty",
+    "north": "orespawn:block/manty",
+    "east": "orespawn:block/manty",
+    "south": "orespawn:block/manty",
+    "west": "orespawn:block/manty",
+    "particle": "orespawn:block/manty"
+  },
+  "render_type": "solid"
+}

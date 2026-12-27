@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/rainbow_log_top",
+    "up": "orespawn:block/rainbow_log_top",
+    "north": "orespawn:block/rainbow_log",
+    "east": "orespawn:block/rainbow_log",
+    "south": "orespawn:block/rainbow_log",
+    "west": "orespawn:block/rainbow_log",
+    "particle": "orespawn:block/rainbow_log_top"
+  },
+  "render_type": "solid"
+}

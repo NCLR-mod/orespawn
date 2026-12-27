@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:compressed_planks"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:compressed_pressure_plate"
+  }
+}

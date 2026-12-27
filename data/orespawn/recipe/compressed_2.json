@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:compressed_wood"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "orespawn:compressed_planks"
+  }
+}

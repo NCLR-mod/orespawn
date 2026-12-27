@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:snowball",
+  "item": "orespawn:ultimate_ray_gun",
+  "damage": 0.0
+}

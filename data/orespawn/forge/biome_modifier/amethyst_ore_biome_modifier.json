@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:tag",
+  "features": "orespawn:amethyst_ore",
+  "step": "underground_ores"
+}

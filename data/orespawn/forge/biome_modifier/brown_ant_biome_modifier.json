@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "spawners": {
+    "type": "orespawn:brown_ant",
+    "weight": 100,
+    "minCount": 3,
+    "maxCount": 10
+  }
+}

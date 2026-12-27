@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.7,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "orespawn:ruby_ore"
+  },
+  "result": {
+    "id": "orespawn:ruby"
+  }
+}

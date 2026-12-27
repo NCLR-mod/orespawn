@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ddd"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:grass_block"
+    },
+    "b": {
+      "tag": "minecraft:dirt"
+    },
+    "c": {
+      "item": "orespawn:craziness_cube"
+    },
+    "d": {
+      "tag": "minecraft:stone"
+    }
+  },
+  "result": {
+    "id": "orespawn:placeable_island",
+    "count": 1
+  }
+}

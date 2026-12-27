@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "orespawn:block/uraniumm_ore",
+    "particle": "orespawn:block/uraniumm_ore"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:crystal_planks"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:crystal_pressure_plate"
+  }
+}

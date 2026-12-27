@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/rainbow_dirt",
+    "up": "orespawn:block/rainbow_dirt",
+    "north": "orespawn:block/rainbow_dirt",
+    "east": "orespawn:block/rainbow_dirt",
+    "south": "orespawn:block/rainbow_dirt",
+    "west": "orespawn:block/rainbow_dirt",
+    "particle": "orespawn:block/rainbow_dirt"
+  },
+  "render_type": "solid"
+}

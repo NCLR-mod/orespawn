@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "spawners": {
+    "type": "orespawn:enchanted_golden_apple_cow",
+    "weight": 12,
+    "minCount": 1,
+    "maxCount": 5
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "orespawn:custom/torch",
+  "textures": {
+    "all": "orespawn:block/extreme",
+    "particle": "orespawn:block/extreme",
+    "1": "orespawn:block/extreme"
+  },
+  "render_type": "cutout"
+}

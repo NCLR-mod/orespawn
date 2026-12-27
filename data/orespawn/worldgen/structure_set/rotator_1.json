@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 1689210592,
+    "separation": 5,
+    "spacing": 18,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:rotator_1",
+      "weight": 1
+    }
+  ]
+}

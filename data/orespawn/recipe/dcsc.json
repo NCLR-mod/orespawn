@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "b ",
+    "b "
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:crystal_planks"
+    },
+    "b": {
+      "item": "orespawn:crystal_shards"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:crystal_wood_hoe"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orespawn:hat",
+        "processors": {
+          "processors": [
+            {
+              "blocks": [
+                "minecraft:structure_block"
+              ],
+              "processor_type": "minecraft:block_ignore"
+            }
+          ]
+        },
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty",
+  "name": "orespawn:platypus_hat"
+}

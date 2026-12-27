@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 550.0,
+    "minecraft:movement_speed": 0.3
+  },
+  "width": 1.8,
+  "height": 5.5,
+  "fire_immune": true,
+  "model": "orespawn:jeffery#main",
+  "texture": "orespawn:entity/jefferynoglow"
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:iron_sword"
+    },
+    "b": {
+      "item": "minecraft:wither_rose"
+    },
+    "c": {
+      "item": "orespawn:robo_range_upgrade"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:robo_defense_upgrade"
+  }
+}

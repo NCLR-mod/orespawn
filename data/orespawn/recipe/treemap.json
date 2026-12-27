@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "bdb",
+    "ebf"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:amethyst_block"
+    },
+    "b": {
+      "item": "orespawn:ultimate_ingot"
+    },
+    "c": {
+      "item": "minecraft:diamond_block"
+    },
+    "d": {
+      "item": "minecraft:map"
+    },
+    "e": {
+      "item": "minecraft:gold_block"
+    },
+    "f": {
+      "item": "orespawn:ruby_block"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:goodness_tree_map"
+  }
+}

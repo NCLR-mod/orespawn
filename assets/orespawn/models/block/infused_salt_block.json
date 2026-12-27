@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/image",
+    "up": "orespawn:block/image",
+    "north": "orespawn:block/image",
+    "east": "orespawn:block/image",
+    "south": "orespawn:block/image",
+    "west": "orespawn:block/image",
+    "particle": "orespawn:block/image"
+  },
+  "render_type": "solid"
+}

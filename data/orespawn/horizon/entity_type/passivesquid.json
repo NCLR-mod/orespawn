@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:dolphin",
+  "attributes": {
+    "minecraft:max_health": 20.0,
+    "minecraft:movement_speed": 0.3
+  },
+  "width": 0.8,
+  "height": 0.8,
+  "model": "orespawn:attacksquid#main",
+  "texture": "orespawn:entity/attacksquid"
+}

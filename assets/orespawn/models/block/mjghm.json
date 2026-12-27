@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/zilla",
+    "up": "orespawn:block/zilla",
+    "north": "orespawn:block/zilla",
+    "east": "orespawn:block/zilla",
+    "south": "orespawn:block/zilla",
+    "west": "orespawn:block/zilla",
+    "particle": "orespawn:block/zilla"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 10.0,
+    "minecraft:movement_speed": 0.4
+  },
+  "width": 0.6,
+  "height": 0.9,
+  "model": "orespawn:easterbunny#main",
+  "texture": "orespawn:entity/nubtyt"
+}

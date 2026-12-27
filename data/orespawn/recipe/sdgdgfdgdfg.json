@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcc",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "orespawn:waterchargepoj"
+    },
+    "c": {
+      "item": "minecraft:ink_sac"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:squid_zooka"
+  }
+}

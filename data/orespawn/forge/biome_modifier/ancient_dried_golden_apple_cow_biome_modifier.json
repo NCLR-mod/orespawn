@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:tag",
+  "features": "orespawn:ancient_dried_golden_apple_cow",
+  "step": "underground_ores"
+}

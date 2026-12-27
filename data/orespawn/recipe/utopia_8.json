@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:stick"
+    },
+    "b": {
+      "item": "orespawn:utopia_planks"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:utopia_fence_gate"
+  }
+}

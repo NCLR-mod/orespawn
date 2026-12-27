@@ -1,0 +1,35 @@
+{
+  "discard_chance_on_air_exposure": 0,
+  "size": 4,
+  "targets": [
+    {
+      "state": "orespawn:ruby_ore",
+      "target": {
+        "predicate_type": "tag_match",
+        "tag": "minecraft:stone_ore_replaceables"
+      }
+    },
+    {
+      "state": "orespawn:ruby_ore",
+      "target": {
+        "block_state": "minecraft:deepslate",
+        "predicate_type": "blockstate_match"
+      }
+    },
+    {
+      "state": "orespawn:ruby_ore",
+      "target": {
+        "block_state": "minecraft:tuff",
+        "predicate_type": "blockstate_match"
+      }
+    },
+    {
+      "state": "orespawn:ruby_ore",
+      "target": {
+        "block_state": "orespawn:compressed_stone",
+        "predicate_type": "blockstate_match"
+      }
+    }
+  ],
+  "type": "minecraft:ore"
+}

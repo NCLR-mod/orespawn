@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/craziness_cube",
+    "up": "orespawn:block/craziness_cube",
+    "north": "orespawn:block/craziness_cube",
+    "east": "orespawn:block/craziness_cube",
+    "south": "orespawn:block/craziness_cube",
+    "west": "orespawn:block/craziness_cube",
+    "particle": "orespawn:block/craziness_cube"
+  },
+  "render_type": "solid"
+}

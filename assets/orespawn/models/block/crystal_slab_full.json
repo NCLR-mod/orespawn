@@ -1,0 +1,10 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "particle": "orespawn:block/crystalplanks",
+    "bottom": "orespawn:block/crystalplanks",
+    "top": "orespawn:block/crystalplanks",
+    "side": "orespawn:block/crystalplanks"
+  },
+  "render_type": "translucent"
+}

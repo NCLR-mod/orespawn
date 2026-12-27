@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:redstone_block"
+    },
+    "b": {
+      "item": "orespawn:ultimate_axe"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:chainsaw"
+  }
+}

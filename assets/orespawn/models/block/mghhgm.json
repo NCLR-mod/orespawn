@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/mothray",
+    "up": "orespawn:block/mothray",
+    "north": "orespawn:block/mothray",
+    "east": "orespawn:block/mothray",
+    "south": "orespawn:block/mothray",
+    "west": "orespawn:block/mothray",
+    "particle": "orespawn:block/mothray"
+  },
+  "render_type": "solid"
+}

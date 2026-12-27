@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "orespawn:marble"
+  },
+  "result": {
+    "id": "orespawn:marble_stairs"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/rarara",
+    "up": "orespawn:block/rarara",
+    "north": "orespawn:block/rarara",
+    "east": "orespawn:block/rarara",
+    "south": "orespawn:block/rarara",
+    "west": "orespawn:block/rarara",
+    "particle": "orespawn:block/rarara"
+  },
+  "render_type": "solid"
+}

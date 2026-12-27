@@ -1,0 +1,25 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orespawn:entdungeon1",
+        "processors": {
+          "processors": [
+            {
+              "blocks": [
+                "minecraft:structure_block",
+                "minecraft:grass_block"
+              ],
+              "processor_type": "minecraft:block_ignore"
+            }
+          ]
+        },
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty",
+  "name": "orespawn:entdungeon"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:porkchop"
+    },
+    "b": {
+      "item": "orespawn:salt"
+    }
+  },
+  "result": {
+    "count": 3,
+    "id": "orespawn:bacon"
+  }
+}

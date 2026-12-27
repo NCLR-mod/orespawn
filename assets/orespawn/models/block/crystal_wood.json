@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/crystallog",
+    "up": "orespawn:block/crystallog",
+    "north": "orespawn:block/crystallog",
+    "east": "orespawn:block/crystallog",
+    "south": "orespawn:block/crystallog",
+    "west": "orespawn:block/crystallog",
+    "particle": "orespawn:block/crystallog"
+  },
+  "render_type": "translucent"
+}

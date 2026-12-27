@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "type=bottom,waterlogged=false": {
+      "model": "orespawn:block/experience_slab"
+    },
+    "type=bottom,waterlogged=true": {
+      "model": "orespawn:block/experience_slab"
+    },
+    "type=top,waterlogged=false": {
+      "model": "orespawn:block/experience_slab_top"
+    },
+    "type=top,waterlogged=true": {
+      "model": "orespawn:block/experience_slab_top"
+    },
+    "type=double,waterlogged=false": {
+      "model": "orespawn:block/experience_slab_full"
+    },
+    "type=double,waterlogged=true": {
+      "model": "orespawn:block/experience_slab_full"
+    }
+  }
+}

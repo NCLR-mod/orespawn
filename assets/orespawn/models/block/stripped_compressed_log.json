@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/stripedcompressedlogside",
+    "up": "orespawn:block/stripedcompressedlogside",
+    "north": "orespawn:block/stripedcompressedlogtop",
+    "east": "orespawn:block/stripedcompressedlogtop",
+    "south": "orespawn:block/stripedcompressedlogtop",
+    "west": "orespawn:block/stripedcompressedlogtop",
+    "particle": "orespawn:block/stripedcompressedlogside"
+  },
+  "render_type": "solid"
+}

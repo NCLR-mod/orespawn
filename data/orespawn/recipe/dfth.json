@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a ",
+    "bc"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:ultimate_axe"
+    },
+    "b": {
+      "item": "orespawn:ultimate_sword"
+    },
+    "c": {
+      "item": "orespawn:green_goo"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:ultimate_battle_axe"
+  }
+}

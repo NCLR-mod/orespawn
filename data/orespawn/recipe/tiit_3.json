@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 0.98,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "orespawn:titanium_ore"
+  },
+  "result": {
+    "id": "orespawn:titanium_nugget"
+  }
+}

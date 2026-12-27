@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "orespawn:crystal_plains",
+  "spawners": {
+    "type": "orespawn:crystal_apple_cow",
+    "weight": 35,
+    "minCount": 1,
+    "maxCount": 5
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 200.0,
+    "minecraft:movement_speed": 0.1
+  },
+  "width": 4.0,
+  "height": 4.0,
+  "fire_immune": true,
+  "model": "orespawn:nightmare#main",
+  "texture": "orespawn:entity/nightmare"
+}

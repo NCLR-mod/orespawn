@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:tag",
+  "features": "orespawn:ancient_dried_hercules_beetle",
+  "step": "underground_ores"
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "orespawn:block/palm_planks",
+    "bottom": "orespawn:block/palm_planks",
+    "top": "orespawn:block/palm_planks",
+    "side": "orespawn:block/palm_planks"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "orespawn:block/sdafgdsgssdg",
+    "particle": "orespawn:block/sdafgdsgssdg"
+  },
+  "render_type": "cutout"
+}

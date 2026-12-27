@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:powder_snow_bucket"
+    },
+    "b": {
+      "item": "minecraft:packed_ice"
+    },
+    "c": {
+      "item": "minecraft:ice"
+    },
+    "d": {
+      "item": "orespawn:raygun"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:icicle_launcher"
+  }
+}

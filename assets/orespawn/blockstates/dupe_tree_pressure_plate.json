@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "orespawn:block/dupe_tree_pressure_plate"
+    },
+    "powered=true": {
+      "model": "orespawn:block/dupe_tree_pressure_plate_down"
+    }
+  }
+}

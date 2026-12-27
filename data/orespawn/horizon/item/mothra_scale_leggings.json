@@ -1,0 +1,41 @@
+{
+  "template": "minecraft:diamond_leggings",
+  "components": {
+    "minecraft:enchantments": {
+      "minecraft:protection": 4,
+      "minecraft:fire_protection": 4,
+      "minecraft:blast_protection": 4,
+      "minecraft:projectile_protection": 4
+    },
+    "minecraft:max_damage": 375,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "orespawn:base_armor",
+        "amount": 5,
+        "operation": "add_value",
+        "slot": "legs"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "orespawn:base_armor_toughness",
+        "amount": 3.0,
+        "operation": "add_value",
+        "slot": "legs"
+      },
+      {
+        "type": "minecraft:knockback_resistance",
+        "id": "orespawn:base_knockback_resistance",
+        "amount": 0.0,
+        "operation": "add_value",
+        "slot": "legs"
+      }
+    ],
+    "minecraft:equippable": {
+      "slot": "legs",
+      "asset_id": "orespawn:mothra_scale",
+      "equip_sound": "item.armor.equip_diamond",
+      "damage_on_hurt": true
+    }
+  }
+}

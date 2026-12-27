@@ -1,0 +1,14 @@
+{
+  "template": "minecraft:fishing_rod",
+  "components": {
+    "minecraft:max_damage": 328,
+    "minecraft:damage_resistant": {
+      "types": "#minecraft:is_fire"
+    },
+    "minecraft:enchantments": {
+      "minecraft:luck_of_the_sea": 3,
+      "minecraft:lure": 3,
+      "minecraft:unbreaking": 3
+    }
+  }
+}

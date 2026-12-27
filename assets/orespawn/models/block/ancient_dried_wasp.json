@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/waso",
+    "up": "orespawn:block/waso",
+    "north": "orespawn:block/waso",
+    "east": "orespawn:block/waso",
+    "south": "orespawn:block/waso",
+    "west": "orespawn:block/waso",
+    "particle": "orespawn:block/waso"
+  },
+  "render_type": "solid"
+}

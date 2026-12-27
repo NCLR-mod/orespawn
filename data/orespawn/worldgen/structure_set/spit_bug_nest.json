@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 884925060,
+    "separation": 4,
+    "spacing": 12,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:spit_bug_nest",
+      "weight": 1
+    }
+  ]
+}

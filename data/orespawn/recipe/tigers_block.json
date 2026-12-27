@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:tigers_eye_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:tigers_eye_block"
+  }
+}

@@ -1,0 +1,13 @@
+id = "orespawn"
+name = "矿石菌种 (OreSpawn)"
+version = "2.1.0"
+description = "矿石菌种 2.1.0：适配 NCLR 2.2.0 重建（修复 build_creative_mode_tab_contents 接口版本不匹配导致 WASM 未加载）；跨模组适配性优化：扫描全部已加载维度、实体/物品/方块 ID 严格隔离、8 个主世界结构支持模组主世界群系并继续避开海洋/河流/海滩；其余内容与 2.0.0 一致。"
+authors = ["ranrui151"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "77ca068ef1dd26a6b0a387db9dd54c6141a277b0e73ee63960e9ff666bf9d09641035325aa703aee69963e7b27b0721a64893be2e4248c26bab0444176652453"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

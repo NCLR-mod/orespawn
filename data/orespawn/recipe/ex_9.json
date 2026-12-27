@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "orespawn:experience_plansk"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "orespawn:experience_button"
+  }
+}

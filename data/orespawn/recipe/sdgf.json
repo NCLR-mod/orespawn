@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " b ",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:pink_tourmaline_ingot"
+    },
+    "b": {
+      "item": "orespawn:crystal_shards"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:pink_tourmaline_pickaxe"
+  }
+}

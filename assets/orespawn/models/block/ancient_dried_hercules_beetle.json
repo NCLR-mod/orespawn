@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/herc",
+    "up": "orespawn:block/herc",
+    "north": "orespawn:block/herc",
+    "east": "orespawn:block/herc",
+    "south": "orespawn:block/herc",
+    "west": "orespawn:block/herc",
+    "particle": "orespawn:block/herc"
+  },
+  "render_type": "solid"
+}

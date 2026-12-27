@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "plains",
+    "orespawn:mining_dimension",
+    "forest"
+  ],
+  "spawners": {
+    "type": "orespawn:wasp",
+    "weight": 45,
+    "minCount": 1,
+    "maxCount": 3
+  }
+}

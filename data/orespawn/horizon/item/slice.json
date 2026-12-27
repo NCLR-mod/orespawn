@@ -1,0 +1,22 @@
+{
+  "template": "minecraft:diamond_sword",
+  "components": {
+    "minecraft:max_damage": 10001,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "id": "orespawn:base_attack_damage",
+        "amount": 499.0,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "id": "orespawn:base_attack_speed",
+        "amount": -2.5,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ]
+  }
+}

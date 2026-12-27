@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "orespawn:block/compressedplanks",
+    "bottom": "orespawn:block/compressedplanks",
+    "top": "orespawn:block/compressedplanks",
+    "side": "orespawn:block/compressedplanks"
+  },
+  "render_type": "solid"
+}

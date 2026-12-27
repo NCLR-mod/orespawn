@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab ",
+    "bac",
+    " ca"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:emperor_scorpion_scale"
+    },
+    "b": {
+      "item": "orespawn:uranium_nugget"
+    },
+    "c": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:emperor_scorpion_blow_dart"
+  }
+}

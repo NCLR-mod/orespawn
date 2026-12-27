@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "orespawn:mining_dimension",
+  "spawners": {
+    "type": "orespawn:baryonyx",
+    "weight": 35,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

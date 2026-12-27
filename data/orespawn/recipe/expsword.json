@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:experience_bottle"
+    },
+    "b": {
+      "item": "orespawn:emeralds_sword"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:experience_sword"
+  }
+}

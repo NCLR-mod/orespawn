@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 724854993,
+    "separation": 6,
+    "spacing": 16,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:waterdragonlair",
+      "weight": 1
+    }
+  ]
+}

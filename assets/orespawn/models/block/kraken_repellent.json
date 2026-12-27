@@ -1,0 +1,9 @@
+{
+  "parent": "orespawn:custom/torch3",
+  "textures": {
+    "all": "orespawn:block/krakk",
+    "particle": "orespawn:block/krakk",
+    "0": "orespawn:block/krakk"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:palm_tree_log"
+    },
+    {
+      "item": "orespawn:palm_tree_log"
+    },
+    {
+      "item": "orespawn:palm_tree_log"
+    },
+    {
+      "item": "orespawn:palm_tree_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "orespawn:palm_tree_wood"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 0.91,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "orespawn:uranium_ore"
+  },
+  "result": {
+    "id": "orespawn:uranium_nugget"
+  }
+}

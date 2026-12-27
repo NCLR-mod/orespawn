@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:allay",
+  "attributes": {
+    "minecraft:max_health": 200.0,
+    "minecraft:movement_speed": 0.3
+  },
+  "width": 7.0,
+  "height": 2.0,
+  "fire_immune": true,
+  "model": "orespawn:mothra#main",
+  "texture": "orespawn:entity/mothranew"
+}

@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 1742619859,
+    "separation": 38,
+    "spacing": 47,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:nightmare_dungeon",
+      "weight": 1
+    }
+  ]
+}

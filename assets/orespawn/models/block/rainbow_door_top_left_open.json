@@ -1,0 +1,9 @@
+{
+  "parent": "block/door_top_left_open",
+  "textures": {
+    "particle": "orespawn:block/rainbowdoorbottom",
+    "bottom": "orespawn:block/rainbowdoorbottom",
+    "top": "orespawn:block/rainbowdoortop"
+  },
+  "render_type": "cutout"
+}

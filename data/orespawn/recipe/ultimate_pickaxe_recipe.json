@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    " b ",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:ultimate_ingot"
+    },
+    "b": {
+      "item": "orespawn:netherite_stick"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:ultimate_pickaxe"
+  }
+}

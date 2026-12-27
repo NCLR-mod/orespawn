@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 2.1,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "orespawn:corrupted_cobblestone"
+  },
+  "result": {
+    "id": "orespawn:corrupted_stone"
+  }
+}

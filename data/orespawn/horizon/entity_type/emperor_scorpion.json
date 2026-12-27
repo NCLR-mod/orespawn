@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 350.0,
+    "minecraft:movement_speed": 0.2
+  },
+  "width": 3.6,
+  "height": 1.3,
+  "model": "orespawn:emperor_scorpion#main",
+  "texture": "orespawn:entity/emperorscorpiontexture"
+}

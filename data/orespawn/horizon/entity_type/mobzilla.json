@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 1024.0,
+    "minecraft:movement_speed": 0.6
+  },
+  "width": 8.0,
+  "height": 20.0,
+  "model": "orespawn:mobzilla#main",
+  "texture": "orespawn:entity/mobzilla"
+}

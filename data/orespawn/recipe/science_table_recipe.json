@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "ddd",
+    "eee"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:spyglass"
+    },
+    "b": {
+      "item": "minecraft:map"
+    },
+    "c": {
+      "item": "minecraft:emerald"
+    },
+    "d": {
+      "item": "minecraft:white_wool"
+    },
+    "e": {
+      "item": "orespawn:marble"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:science_table"
+  }
+}

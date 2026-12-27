@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:water_bucket"
+    },
+    {
+      "item": "orespawn:ancient_dried_butterfly_spawn_egg"
+    }
+  ],
+  "result": {
+    "id": "orespawn:butterfly_spawn_egg",
+    "count": 1
+  }
+}

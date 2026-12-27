@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/gyugyugu",
+    "up": "orespawn:block/gyugyugu",
+    "north": "orespawn:block/gyugyugu",
+    "east": "orespawn:block/gyugyugu",
+    "south": "orespawn:block/gyugyugu",
+    "west": "orespawn:block/gyugyugu",
+    "particle": "orespawn:block/gyugyugu"
+  },
+  "render_type": "solid"
+}

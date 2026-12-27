@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "orespawn:block/corrupted_bush_flower",
+    "particle": "orespawn:block/corrupted_bush_flower"
+  },
+  "render_type": "cutout"
+}

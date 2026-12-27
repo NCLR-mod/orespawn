@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "orespawn:danger_dimension",
+  "features": "orespawn:corrupted_star_flower",
+  "step": "vegetal_decoration"
+}

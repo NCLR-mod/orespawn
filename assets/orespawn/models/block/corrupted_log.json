@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/corrupted_log_top",
+    "up": "orespawn:block/corrupted_log_top",
+    "north": "orespawn:block/corrupted_log",
+    "east": "orespawn:block/corrupted_log",
+    "south": "orespawn:block/corrupted_log",
+    "west": "orespawn:block/corrupted_log",
+    "particle": "orespawn:block/corrupted_log_top"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:dead_irukanji"
+    },
+    "b": {
+      "item": "orespawn:crystal_shards"
+    },
+    "c": {
+      "item": "orespawn:peacock_feather"
+    }
+  },
+  "result": {
+    "count": 2,
+    "id": "orespawn:irukanji_arrow"
+  }
+}

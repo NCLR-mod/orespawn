@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:dupe_tree_log"
+    },
+    {
+      "item": "orespawn:dupe_tree_log"
+    },
+    {
+      "item": "orespawn:dupe_tree_log"
+    },
+    {
+      "item": "orespawn:dupe_tree_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "orespawn:dupe_tree_wood"
+  }
+}

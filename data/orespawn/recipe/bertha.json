@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " b ",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:big_bertha_blade"
+    },
+    "b": {
+      "item": "orespawn:big_bertha_hilt"
+    },
+    "c": {
+      "item": "orespawn:big_bertha_handle"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:big_bertha"
+  }
+}

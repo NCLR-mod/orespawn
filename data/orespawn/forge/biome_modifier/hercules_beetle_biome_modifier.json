@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "orespawn:mining_dimension",
+  "spawners": {
+    "type": "orespawn:hercules_beetle",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

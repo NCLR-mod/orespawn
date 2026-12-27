@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 5.0,
+    "minecraft:movement_speed": 0.4
+  },
+  "width": 0.4,
+  "height": 0.4,
+  "model": "orespawn:rat#main",
+  "texture": "orespawn:entity/rat"
+}

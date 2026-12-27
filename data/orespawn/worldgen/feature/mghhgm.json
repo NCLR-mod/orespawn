@@ -1,0 +1,14 @@
+{
+  "discard_chance_on_air_exposure": 0,
+  "size": 5,
+  "targets": [
+    {
+      "state": "orespawn:mghhgm",
+      "target": {
+        "predicate_type": "tag_match",
+        "tag": "forge:stone"
+      }
+    }
+  ],
+  "type": "minecraft:ore"
+}

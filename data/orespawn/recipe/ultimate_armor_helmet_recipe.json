@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:ultimate_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:ultimate_armor_helmet"
+  }
+}

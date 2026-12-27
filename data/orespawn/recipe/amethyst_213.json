@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 2.1,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "orespawn:amethyst_ore"
+  },
+  "result": {
+    "id": "orespawn:amethyst"
+  }
+}

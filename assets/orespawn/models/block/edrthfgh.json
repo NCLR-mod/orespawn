@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/mobzilla",
+    "up": "orespawn:block/mobzilla",
+    "north": "orespawn:block/mobzilla",
+    "east": "orespawn:block/mobzilla",
+    "south": "orespawn:block/mobzilla",
+    "west": "orespawn:block/mobzilla",
+    "particle": "orespawn:block/mobzilla"
+  },
+  "render_type": "solid"
+}

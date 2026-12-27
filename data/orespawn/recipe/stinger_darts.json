@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:scorpion_stinger"
+    },
+    {
+      "item": "orespawn:emperor_scorpion_scale"
+    }
+  ],
+  "result": {
+    "count": 8,
+    "id": "orespawn:stinger_dart"
+  }
+}

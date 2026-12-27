@@ -1,0 +1,26 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orespawn:waterdrla",
+        "processors": {
+          "processors": [
+            {
+              "blocks": [
+                "minecraft:structure_block",
+                "minecraft:grass_block",
+                "minecraft:dirt"
+              ],
+              "processor_type": "minecraft:block_ignore"
+            }
+          ]
+        },
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty",
+  "name": "orespawn:waterdragonlair"
+}

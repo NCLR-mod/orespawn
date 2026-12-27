@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:allay",
+  "attributes": {
+    "minecraft:max_health": 100.0,
+    "minecraft:movement_speed": 0.3
+  },
+  "width": 0.6,
+  "height": 0.6,
+  "model": "orespawn:repols#main",
+  "texture": "orespawn:entity/laserpurple"
+}

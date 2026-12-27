@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:peacock_feather"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:peacock_feathers_boots"
+  }
+}

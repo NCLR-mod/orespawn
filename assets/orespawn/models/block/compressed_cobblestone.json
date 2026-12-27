@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/ccco",
+    "up": "orespawn:block/ccco",
+    "north": "orespawn:block/ccco",
+    "east": "orespawn:block/ccco",
+    "south": "orespawn:block/ccco",
+    "west": "orespawn:block/ccco",
+    "particle": "orespawn:block/ccco"
+  },
+  "render_type": "solid"
+}

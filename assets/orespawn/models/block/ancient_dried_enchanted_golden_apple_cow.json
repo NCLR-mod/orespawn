@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/egoldenapl",
+    "up": "orespawn:block/egoldenapl",
+    "north": "orespawn:block/egoldenapl",
+    "east": "orespawn:block/egoldenapl",
+    "south": "orespawn:block/egoldenapl",
+    "west": "orespawn:block/egoldenapl",
+    "particle": "orespawn:block/egoldenapl"
+  },
+  "render_type": "solid"
+}

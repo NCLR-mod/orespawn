@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:crystal_shards"
+    },
+    "b": {
+      "item": "orespawn:crystal_planks"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:crystal_fence_gate"
+  }
+}

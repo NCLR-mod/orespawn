@@ -1,0 +1,24 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "orespawn:cherry_forest",
+    "orespawn:peachy_forest",
+    "birch_forest",
+    "crimson_forest",
+    "dark_forest",
+    "flower_forest",
+    "forest",
+    "old_growth_birch_forest",
+    "warped_forest",
+    "windswept_forest",
+    "bamboo_jungle",
+    "jungle",
+    "sparse_jungle"
+  ],
+  "spawners": {
+    "type": "orespawn:caterkiller",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

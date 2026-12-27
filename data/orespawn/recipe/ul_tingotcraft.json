@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "orespawn:uranium_nugget"
+    },
+    {
+      "item": "orespawn:uranium_nugget"
+    },
+    {
+      "item": "orespawn:uranium_nugget"
+    },
+    {
+      "item": "orespawn:uranium_nugget"
+    },
+    {
+      "item": "orespawn:titanium_nugget"
+    },
+    {
+      "item": "orespawn:titanium_nugget"
+    },
+    {
+      "item": "orespawn:titanium_nugget"
+    },
+    {
+      "item": "orespawn:titanium_nugget"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "orespawn:ultimate_ingot"
+  }
+}

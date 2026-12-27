@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:peachy_door",
+    "orespawn:peachy_trapdoor",
+    "orespawn:cherry_door",
+    "orespawn:cherry_trap_door",
+    "orespawn:experience_door",
+    "orespawn:experience_trap_door",
+    "orespawn:dupe_tree_door",
+    "orespawn:dupe_tree_trap_door",
+    "orespawn:palm_tree_door",
+    "orespawn:palm_tree_trap_door",
+    "orespawn:corrupted_door",
+    "orespawn:corrupted_trap_door",
+    "orespawn:compressed_door",
+    "orespawn:compressed_trap_door",
+    "orespawn:rainbow_door",
+    "orespawn:crystal_door",
+    "orespawn:crystal_trapdoor",
+    "orespawn:utopia_door",
+    "orespawn:utopia_trapdoor"
+  ]
+}

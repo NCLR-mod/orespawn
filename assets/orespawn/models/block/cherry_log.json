@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/cherrytop",
+    "up": "orespawn:block/cherrytop",
+    "north": "orespawn:block/cherrysidewood",
+    "east": "orespawn:block/cherrysidewood",
+    "south": "orespawn:block/cherrysidewood",
+    "west": "orespawn:block/cherrysidewood",
+    "particle": "orespawn:block/cherrytop"
+  },
+  "render_type": "solid"
+}

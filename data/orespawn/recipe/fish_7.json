@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 2.1,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "orespawn:green_fish"
+  },
+  "result": {
+    "id": "orespawn:cooked_green_fish"
+  }
+}

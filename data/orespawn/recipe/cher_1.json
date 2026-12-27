@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bark",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:cherry_log"
+    }
+  },
+  "result": {
+    "count": 3,
+    "id": "orespawn:cherry_wood"
+  }
+}

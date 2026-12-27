@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "orespawn:blocks/ruby_ore",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "orespawn:ruby",
+          "modifier": [
+            {
+              "count": 2,
+              "type": "minecraft:set_count"
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/strippedutopialogtop",
+    "up": "orespawn:block/strippedutopialogtop",
+    "north": "orespawn:block/strippedutopialog",
+    "east": "orespawn:block/strippedutopialog",
+    "south": "orespawn:block/strippedutopialog",
+    "west": "orespawn:block/strippedutopialog",
+    "particle": "orespawn:block/strippedutopialogtop"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    "bc ",
+    "de "
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:raygun"
+    },
+    "b": {
+      "item": "orespawn:green_goo"
+    },
+    "c": {
+      "item": "orespawn:bighamy"
+    },
+    "d": {
+      "item": "orespawn:mantis_claw"
+    },
+    "e": {
+      "item": "orespawn:water_dragon_scale"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:big_bertha_handle"
+  }
+}

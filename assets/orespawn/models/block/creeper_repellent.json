@@ -1,0 +1,9 @@
+{
+  "parent": "orespawn:custom/torch2",
+  "textures": {
+    "all": "orespawn:block/creper",
+    "particle": "orespawn:block/creper",
+    "2": "orespawn:block/creper"
+  },
+  "render_type": "cutout"
+}

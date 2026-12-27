@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/nastybomb_top",
+    "up": "orespawn:block/nastybomb_top",
+    "north": "orespawn:block/nastybomb_side",
+    "east": "orespawn:block/nastybomb_side",
+    "south": "orespawn:block/nastybomb_side",
+    "west": "orespawn:block/nastybomb_side",
+    "particle": "orespawn:block/nastybomb_top"
+  },
+  "render_type": "solid"
+}

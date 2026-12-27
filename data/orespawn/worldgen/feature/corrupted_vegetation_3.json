@@ -1,0 +1,47 @@
+{
+  "features": [
+    {
+      "feature": {
+        "to_place": {
+          "id": "orespawn:corrupted_twisted_flowers"
+        },
+        "type": "minecraft:simple_block"
+      },
+      "placement": [
+        {
+          "count": 62,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:offset",
+          "x": {
+            "max": 1,
+            "min": -1,
+            "plateau": 0,
+            "type": "minecraft:trapezoid"
+          },
+          "y": {
+            "max": 1,
+            "min": -1,
+            "plateau": 0,
+            "type": "minecraft:trapezoid"
+          },
+          "z": {
+            "max": 1,
+            "min": -1,
+            "plateau": 0,
+            "type": "minecraft:trapezoid"
+          }
+        },
+        {
+          "predicate": {
+            "blocks": "minecraft:air",
+            "type": "minecraft:matching_blocks"
+          },
+          "type": "minecraft:block_predicate_filter"
+        }
+      ]
+    }
+  ],
+  "type": "minecraft:simple_random_selector"
+}

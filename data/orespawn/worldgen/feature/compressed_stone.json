@@ -1,0 +1,14 @@
+{
+  "discard_chance_on_air_exposure": 0,
+  "size": 25,
+  "targets": [
+    {
+      "state": "orespawn:compressed_stone",
+      "target": {
+        "predicate_type": "tag_match",
+        "tag": "forge:stone"
+      }
+    }
+  ],
+  "type": "minecraft:ore"
+}

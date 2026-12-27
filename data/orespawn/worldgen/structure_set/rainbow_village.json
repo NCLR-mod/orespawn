@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "salt": 880039205,
+    "separation": 12,
+    "spacing": 15,
+    "type": "minecraft:random_spread"
+  },
+  "structures": [
+    {
+      "structure": "orespawn:rainbow_village",
+      "weight": 1
+    }
+  ]
+}

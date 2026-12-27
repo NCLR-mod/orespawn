@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "spawners": {
+    "type": "orespawn:flame_moth",
+    "weight": 115,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "orespawn:block/palm_tree_leaves",
+    "particle": "orespawn:block/palm_tree_leaves"
+  }
+}

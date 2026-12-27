@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/sallt",
+    "up": "orespawn:block/sallt",
+    "north": "orespawn:block/sallt",
+    "east": "orespawn:block/sallt",
+    "south": "orespawn:block/sallt",
+    "west": "orespawn:block/sallt",
+    "particle": "orespawn:block/sallt"
+  },
+  "render_type": "solid"
+}

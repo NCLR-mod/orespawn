@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a  ",
+    " bc",
+    " cd"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:laser_charge"
+    },
+    "b": {
+      "item": "orespawn:robo_sniper_head"
+    },
+    "c": {
+      "item": "orespawn:netherite_stick"
+    },
+    "d": {
+      "item": "orespawn:robo_defense_upgrade"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:robo_rifle"
+  }
+}

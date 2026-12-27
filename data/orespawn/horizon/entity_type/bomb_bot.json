@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 5.0,
+    "minecraft:movement_speed": 0.3
+  },
+  "width": 0.6,
+  "height": 1.0,
+  "fire_immune": true,
+  "model": "orespawn:bombbot#main",
+  "texture": "orespawn:entity/bomb_bot"
+}

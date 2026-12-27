@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "orespawn:block/hanging_coconut"
+    },
+    "facing=east": {
+      "model": "orespawn:block/hanging_coconut",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "orespawn:block/hanging_coconut",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "orespawn:block/hanging_coconut",
+      "y": 270
+    }
+  }
+}

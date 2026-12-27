@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "a a",
+    "b b"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:jumpy_bug_scale"
+    },
+    "b": {
+      "item": "minecraft:slime_ball"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:jumpy_boots"
+  }
+}

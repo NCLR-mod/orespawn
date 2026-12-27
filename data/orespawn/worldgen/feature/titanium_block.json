@@ -1,0 +1,35 @@
+{
+  "discard_chance_on_air_exposure": 0,
+  "size": 1,
+  "targets": [
+    {
+      "state": "orespawn:titanium_block",
+      "target": {
+        "block_state": "minecraft:stone",
+        "predicate_type": "blockstate_match"
+      }
+    },
+    {
+      "state": "orespawn:titanium_block",
+      "target": {
+        "block_state": "minecraft:granite",
+        "predicate_type": "blockstate_match"
+      }
+    },
+    {
+      "state": "orespawn:titanium_block",
+      "target": {
+        "block_state": "minecraft:diorite",
+        "predicate_type": "blockstate_match"
+      }
+    },
+    {
+      "state": "orespawn:titanium_block",
+      "target": {
+        "block_state": "minecraft:andesite",
+        "predicate_type": "blockstate_match"
+      }
+    }
+  ],
+  "type": "minecraft:ore"
+}

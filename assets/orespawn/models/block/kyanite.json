@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/kyanitenewq",
+    "up": "orespawn:block/kyanitenewq",
+    "north": "orespawn:block/kyanitenewq",
+    "east": "orespawn:block/kyanitenewq",
+    "south": "orespawn:block/kyanitenewq",
+    "west": "orespawn:block/kyanitenewq",
+    "particle": "orespawn:block/kyanitenewq"
+  },
+  "render_type": "translucent"
+}

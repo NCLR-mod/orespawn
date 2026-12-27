@@ -1,0 +1,14 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "plains",
+    "orespawn:mining_dimension",
+    "forest"
+  ],
+  "spawners": {
+    "type": "orespawn:mantis",
+    "weight": 25,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "orespawn:corrupted_cobblestone"
+  },
+  "result": {
+    "id": "orespawn:mossy_corrupted_bricks"
+  }
+}

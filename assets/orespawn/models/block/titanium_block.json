@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "orespawn:block/titttta",
+    "particle": "orespawn:block/titttta"
+  },
+  "render_type": "solid"
+}

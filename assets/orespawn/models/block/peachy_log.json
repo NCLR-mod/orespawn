@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/ppeachy_log_top",
+    "up": "orespawn:block/ppeachy_log_top",
+    "north": "orespawn:block/peachy_log",
+    "east": "orespawn:block/peachy_log",
+    "south": "orespawn:block/peachy_log",
+    "west": "orespawn:block/peachy_log",
+    "particle": "orespawn:block/ppeachy_log_top"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "orespawn:block/robo_block"
+    },
+    "facing=east": {
+      "model": "orespawn:block/robo_block",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "orespawn:block/robo_block",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "orespawn:block/robo_block",
+      "y": 270
+    }
+  }
+}

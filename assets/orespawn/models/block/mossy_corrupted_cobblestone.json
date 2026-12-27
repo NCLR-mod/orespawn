@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/mossy_corrupted_cobblestone",
+    "up": "orespawn:block/mossy_corrupted_cobblestone",
+    "north": "orespawn:block/mossy_corrupted_cobblestone",
+    "east": "orespawn:block/mossy_corrupted_cobblestone",
+    "south": "orespawn:block/mossy_corrupted_cobblestone",
+    "west": "orespawn:block/mossy_corrupted_cobblestone",
+    "particle": "orespawn:block/mossy_corrupted_cobblestone"
+  },
+  "render_type": "solid"
+}

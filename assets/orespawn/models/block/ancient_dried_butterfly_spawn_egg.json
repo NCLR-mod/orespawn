@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "orespawn:block/butterfl",
+    "up": "orespawn:block/butterfl",
+    "north": "orespawn:block/butterfl",
+    "east": "orespawn:block/butterfl",
+    "south": "orespawn:block/butterfl",
+    "west": "orespawn:block/butterfl",
+    "particle": "orespawn:block/butterfl"
+  },
+  "render_type": "solid"
+}

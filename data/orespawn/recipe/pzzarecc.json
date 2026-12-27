@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    "cd"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:bread"
+    },
+    "b": {
+      "item": "orespawn:cheese"
+    },
+    "c": {
+      "item": "orespawn:cooked_bacon"
+    },
+    "d": {
+      "item": "orespawn:tomato"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:pizza"
+  }
+}

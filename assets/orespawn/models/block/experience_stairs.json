@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "orespawn:block/expplanks",
+    "bottom": "orespawn:block/expplanks",
+    "top": "orespawn:block/expplanks",
+    "side": "orespawn:block/expplanks"
+  },
+  "render_type": "solid"
+}

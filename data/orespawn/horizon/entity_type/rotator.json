@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:armadillo",
+  "attributes": {
+    "minecraft:max_health": 35.0,
+    "minecraft:movement_speed": 0.3
+  },
+  "width": 0.8,
+  "height": 1.2,
+  "model": "orespawn:rotator#main",
+  "texture": "orespawn:entity/rotator"
+}

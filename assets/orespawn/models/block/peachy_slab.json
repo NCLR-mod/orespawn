@@ -1,0 +1,10 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "particle": "orespawn:block/peachyfgl",
+    "bottom": "orespawn:block/peachyfgl",
+    "top": "orespawn:block/peachyfgl",
+    "side": "orespawn:block/peachyfgl"
+  },
+  "render_type": "solid"
+}

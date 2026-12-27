@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:snowball",
+  "item": "orespawn:moth_scale",
+  "damage": 0.0
+}

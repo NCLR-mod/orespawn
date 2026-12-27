@@ -1,0 +1,8 @@
+{
+  "parent": "block/button",
+  "textures": {
+    "particle": "orespawn:block/compressedplanks",
+    "texture": "orespawn:block/compressedplanks"
+  },
+  "render_type": "solid"
+}

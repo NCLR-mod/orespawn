@@ -1,0 +1,62 @@
+{
+  "left": 0.1171875,
+  "right": {
+    "left": {
+      "axis": "y",
+      "from_coordinate": -64,
+      "from_value": 0,
+      "to_coordinate": -40,
+      "to_value": 1,
+      "type": "minecraft:gradient"
+    },
+    "right": {
+      "left": -0.1171875,
+      "right": {
+        "left": -0.078125,
+        "right": {
+          "left": {
+            "axis": "y",
+            "from_coordinate": 240,
+            "from_value": 1,
+            "to_coordinate": 256,
+            "to_value": 0,
+            "type": "minecraft:gradient"
+          },
+          "right": {
+            "left": 0.078125,
+            "right": {
+              "input": {
+                "left": -0.703125,
+                "right": {
+                  "left": 4,
+                  "right": {
+                    "input": {
+                      "left": "minecraft:overworld/depth",
+                      "right": {
+                        "input": "minecraft:overworld/factor",
+                        "type": "minecraft:cache"
+                      },
+                      "type": "minecraft:mul"
+                    },
+                    "type": "minecraft:quarter_negative"
+                  },
+                  "type": "minecraft:mul"
+                },
+                "type": "minecraft:add"
+              },
+              "max": 64,
+              "min": -64,
+              "type": "minecraft:clamp"
+            },
+            "type": "minecraft:add"
+          },
+          "type": "minecraft:mul"
+        },
+        "type": "minecraft:add"
+      },
+      "type": "minecraft:add"
+    },
+    "type": "minecraft:mul"
+  },
+  "type": "minecraft:add"
+}

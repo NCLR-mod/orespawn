@@ -1,0 +1,19 @@
+{
+  "discard_chance_on_air_exposure": 0,
+  "size": 1,
+  "targets": [
+    {
+      "state": "orespawn:red_ant_nest",
+      "target": {
+        "block_state": {
+          "id": "minecraft:grass_block",
+          "properties": {
+            "snowy": "false"
+          }
+        },
+        "predicate_type": "blockstate_match"
+      }
+    }
+  ],
+  "type": "minecraft:ore"
+}

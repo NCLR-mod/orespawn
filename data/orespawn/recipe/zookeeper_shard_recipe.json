@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " b ",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "tag": "minecraft:dyes"
+    },
+    "b": {
+      "item": "minecraft:name_tag"
+    },
+    "c": {
+      "item": "orespawn:crystal_shards"
+    }
+  },
+  "result": {
+    "id": "orespawn:zookeeper_shard",
+    "count": 1
+  }
+}

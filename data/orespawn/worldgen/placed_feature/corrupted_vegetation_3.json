@@ -1,0 +1,19 @@
+{
+  "feature": "orespawn:corrupted_vegetation_3",
+  "placement": [
+    {
+      "chance": 18,
+      "type": "minecraft:rarity_filter"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "heightmap": "MOTION_BLOCKING",
+      "type": "minecraft:heightmap"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

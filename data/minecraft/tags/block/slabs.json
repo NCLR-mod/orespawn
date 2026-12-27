@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "orespawn:utopia_slab",
+    "orespawn:crystal_slab",
+    "orespawn:rainbow_slab",
+    "orespawn:compressed_slab",
+    "orespawn:corrupted_slab",
+    "orespawn:palm_tree_slab",
+    "orespawn:dupe_tree_slab",
+    "orespawn:experience_slab",
+    "orespawn:cherry_slab",
+    "orespawn:peachy_slab"
+  ]
+}

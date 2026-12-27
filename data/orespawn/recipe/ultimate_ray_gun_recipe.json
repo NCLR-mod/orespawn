@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abb",
+    "cdb",
+    "cce"
+  ],
+  "key": {
+    "a": {
+      "item": "orespawn:robo_defense_upgrade"
+    },
+    "b": {
+      "item": "orespawn:uranium_nugget"
+    },
+    "c": {
+      "item": "orespawn:titanium_nugget"
+    },
+    "d": {
+      "item": "orespawn:raygun"
+    },
+    "e": {
+      "item": "orespawn:netherite_stick"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "orespawn:ultimate_ray_gun"
+  }
+}
